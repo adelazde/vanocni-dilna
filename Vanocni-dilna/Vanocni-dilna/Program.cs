@@ -6,5 +6,23 @@ class Program
     {
         Console.OutputEncoding = System.Text.Encoding.UTF8;
         Console.WriteLine("Veselé Vánoce!");
+        List<string> darky = new List<string>();
+        NacteniDarku(darky);
+        
+    }
+
+    static void NacteniDarku(List<string> darky)
+    {
+        int p = 0;
+        do
+        {
+            Console.WriteLine("Napis darecky(konec pri 0 a null): " );
+            string dar = Console.ReadLine();
+            if (dar == "0"||dar==null)
+            {
+                p = 1;
+            } 
+            darky.Add(dar);
+        } while (p == 0);
     }
 }
