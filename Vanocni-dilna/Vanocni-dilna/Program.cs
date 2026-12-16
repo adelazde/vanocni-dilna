@@ -24,5 +24,19 @@ class Program
             } 
             darky.Add(dar);
         } while (p == 0);
+
+        Console.WriteLine(VypisDarku(darky));
+    }
+
+    private static string VypisDarku(List<string> darky)
+    {
+        int j = 1;
+        string result= "";
+        foreach (var i in darky)
+        {
+            result+=j+"."+i+"\n";
+            j++;
+        }
+        return result;
     }
 }
