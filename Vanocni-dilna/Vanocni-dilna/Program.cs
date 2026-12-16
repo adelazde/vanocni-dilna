@@ -21,13 +21,18 @@ class Program
             if (dar == "0"||dar==null)
             {
                 p = 1;
-            } 
-            darky.Add(dar);
+            }
+            else
+            {
+                darky.Add(dar); 
+            }
         } while (p == 0);
 
         Console.WriteLine(VypisDarku(darky));
+        PocetDarku(darky);
     }
 
+    
     private static string VypisDarku(List<string> darky)
     {
         int j = 1;
@@ -39,4 +44,11 @@ class Program
         }
         return result;
     }
+
+    private static void PocetDarku(List<string> darky)
+    {
+        Console.WriteLine("Pocet darku: "+darky.Count);
+        Console.ReadKey();
+    }
+    
 }
